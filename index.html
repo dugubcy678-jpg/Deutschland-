@@ -1,0 +1,86 @@
+const extra50Words = [
+  // ১. FARBEN (রঙ) — ১০টি শব্দ
+  {
+    id: "farben", de: "FARBEN", bn: "রঙ", emoji: "🎨",
+    words: [
+      { de: "Rot", plain: "rot", pron: "রোট", bn: "লাল", color: "#ef4444", img: "images/rot.webp", emoji: "🟥" },
+      { de: "Blau", plain: "blau", pron: "ব্লাউ", bn: "নীল", color: "#3b82f6", img: "images/blau.webp", emoji: "🟦" },
+      { de: "Grün", plain: "grün", pron: "গ্রুন", bn: "সবুজ", color: "#22c55e", img: "images/gruen.webp", emoji: "🟩" },
+      { de: "Gelb", plain: "gelb", pron: "গেল্ব", bn: "হলুদ", color: "#eab308", img: "images/gelb.webp", emoji: "🟨" },
+      { de: "Schwarz", plain: "schwarz", pron: "শভার্টস", bn: "কালো", color: "#0f172a", img: "images/schwarz.webp", emoji: "⬛" },
+      { de: "Weiß", plain: "weiß", pron: "ভাইস", bn: "সাদা", color: "#f8fafc", img: "images/weiss.webp", emoji: "⬜" },
+      { de: "Orange", plain: "orange", pron: "ওরাঞ্জে", bn: "কমলা", color: "#f97316", img: "images/orange.webp", emoji: "🟧" },
+      { de: "Lila", plain: "lila", pron: "লিলা", bn: "বেগুনি", color: "#a855f7", img: "images/lila.webp", emoji: "🟪" },
+      { de: "Rosa", plain: "rosa", pron: "রোজা", bn: "গোলাপি", color: "#ec4899", img: "images/rosa.webp", emoji: "🩷" },
+      { de: "Braun", plain: "braun", pron: "ব্রাউন", bn: "বাদামি", color: "#92400e", img: "images/braun.webp", emoji: "🟫" }
+    ]
+  },
+
+  // ২. ESSEN & TRINKEN (খাবার ও পানীয়) — ১০টি শব্দ
+  {
+    id: "essen", de: "ESSEN & TRINKEN", bn: "খাবার ও পানীয়", emoji: "🍽️",
+    words: [
+      { de: "das Brot", plain: "brot", pron: "ডাস ব্রোট", bn: "রুটি", img: "images/brot.webp", emoji: "🍞" },
+      { de: "der Käse", plain: "käse", pron: "ডেয়া(র) কেজে", bn: "পনির", img: "images/kaese.webp", emoji: "🧀" },
+      { de: "das Ei", plain: "ei", pron: "ডাস আই", bn: "ডিম", img: "images/ei.webp", emoji: "🥚" },
+      { de: "der Fisch", plain: "fisch", pron: "ডেয়া(র) ফিশ", bn: "মাছ", img: "images/fisch.webp", emoji: "🐟" },
+      { de: "der Reis", plain: "reis", pron: "ডেয়া(র) রাইস", bn: "ভাত / চাল", img: "images/reis.webp", emoji: "🍚" },
+      { de: "das Fleisch", plain: "fleisch", pron: "ডাস ফ্লাইশ", bn: "মাংস", img: "images/fleisch.webp", emoji: "🥩" },
+      { de: "das Wasser", plain: "wasser", pron: "ডাস ভাসার", bn: "পানি", img: "images/wasser.webp", emoji: "💧" },
+      { de: "die Milch", plain: "milch", pron: "ডি মিল্‌খ", bn: "দুধ", img: "images/milch.webp", emoji: "🥛" },
+      { de: "der Kaffee", plain: "kaffee", pron: "ডেয়া(র) কাফে", bn: "কফি", img: "images/kaffee.webp", emoji: "☕" },
+      { de: "der Tee", plain: "tee", pron: "ডেয়া(র) টে", bn: "চা", img: "images/tee.webp", emoji: "🍵" }
+    ]
+  },
+
+  // ৩. FRÜCHTE & GEMÜSE (ফল ও সবজি) — ১০টি শব্দ
+  {
+    id: "fruechte_gemuese", de: "FRÜCHTE & GEMÜSE", bn: "ফল ও সবজি", emoji: "🍎",
+    words: [
+      { de: "der Apfel", plain: "apfel", pron: "ডেয়া(র) আপফেল", bn: "আপেল", img: "images/apfel.webp", emoji: "🍎" },
+      { de: "die Banane", plain: "banane", pron: "ডি বানানে", bn: "কলা", img: "images/banane.webp", emoji: "🍌" },
+      { de: "die Orange", plain: "orange", pron: "ডি ওরাঞ্জে", bn: "কমলা", img: "images/orange_fruit.webp", emoji: "🍊" },
+      { de: "die Mango", plain: "mango", pron: "ডি ম্যাঙ্গো", bn: "আম", img: "images/mango.webp", emoji: "🥭" },
+      { de: "die Traube", plain: "traube", pron: "ডি ট্রাউবে", bn: "আঙুর", img: "images/traube.webp", emoji: "🍇" },
+      { de: "die Tomate", plain: "tomate", pron: "ডি টোমাটে", bn: "টমেটো", img: "images/tomate.webp", emoji: "🍅" },
+      { de: "die Kartoffel", plain: "kartoffel", pron: "ডি কার্টোফেল", bn: "আলু", img: "images/kartoffel.webp", emoji: "🥔" },
+      { de: "die Karotte", plain: "karotte", pron: "ডি কারোটে", bn: "গাজর", img: "images/karotte.webp", emoji: "🥕" },
+      { de: "die Zwiebel", plain: "zwiebel", pron: "ডি স্বিবেল", bn: "পেঁয়াজ", img: "images/zwiebel.webp", emoji: "🧅" },
+      { de: "die Gurke", plain: "gurke", pron: "ডি গুর্কে", bn: "শসা", img: "images/gurke.webp", emoji: "🥒" }
+    ]
+  },
+
+  // ৪. TRANSPORT & STADT (যাতায়াত ও শহর) — ১০টি শব্দ
+  {
+    id: "transport", de: "TRANSPORT", bn: "যাতায়াত ও গাড়ি", emoji: "🚗",
+    words: [
+      { de: "das Auto", plain: "auto", pron: "ডাস অটো", bn: "গাড়ি", img: "images/auto.webp", emoji: "🚗" },
+      { de: "der Bus", plain: "bus", pron: "ডেয়া(র) বুস", bn: "বাস", img: "images/bus.webp", emoji: "🚌" },
+      { de: "der Zug", plain: "zug", pron: "ডেয়া(র) জুগ", bn: "ট্রেন", img: "images/zug.webp", emoji: "🚆" },
+      { de: "das Fahrrad", plain: "fahrrad", pron: "ডাস ফাররাড", bn: "সাইকেল", img: "images/fahrrad.webp", emoji: "🚲" },
+      { de: "das Flugzeug", plain: "flugzeug", pron: "ডাস ফ্লুগজয়গ", bn: "উড়োজাহাজ", img: "images/flugzeug.webp", emoji: "✈️" },
+      { de: "das Schiff", plain: "schiff", pron: "ডাস শিফ", bn: "জাহাজ", img: "images/schiff.webp", emoji: "🚢" },
+      { de: "das Motorrad", plain: "motorrad", pron: "ডাস মোটোররাড", bn: "মোটরসাইকেল", img: "images/motorrad.webp", emoji: "🏍️" },
+      { de: "die Straße", plain: "straße", pron: "ডি স্ট্রাসে", bn: "রাস্তা", img: "images/strasse.webp", emoji: "🛣️" },
+      { de: "der Bahnhof", plain: "bahnhof", pron: "ডেয়া(র) বানহোফ", bn: "রেলস্টেশন", img: "images/bahnhof.webp", emoji: "🚉" },
+      { de: "das Haus", plain: "haus", pron: "ডাস হাউস", bn: "বাড়ি", img: "images/haus.webp", emoji: "🏠" }
+    ]
+  },
+
+  // ৫. NATUR & WETTER (প্রকৃতি ও আবহাওয়া) — ১০টি শব্দ
+  {
+    id: "natur", de: "NATUR & WETTER", bn: "প্রকৃতি ও আবহাওয়া", emoji: "🌳",
+    words: [
+      { de: "der Baum", plain: "baum", pron: "ডেয়া(র) বাউম", bn: "গাছ", img: "images/baum.webp", emoji: "🌳" },
+      { de: "die Blume", plain: "blume", pron: "ডি ব্লুমে", bn: "ফুল", img: "images/blume.webp", emoji: "🌸" },
+      { de: "die Sonne", plain: "sonne", pron: "ডি জোনে", bn: "সূর্য", img: "images/sonne.webp", emoji: "☀️" },
+      { de: "der Mond", plain: "mond", pron: "ডেয়া(র) মোন্ড", bn: "চাঁদ", img: "images/mond.webp", emoji: "🌙" },
+      { de: "der Stern", plain: "stern", pron: "ডেয়া(র) স্টের্ন", bn: "তারা", img: "images/stern.webp", emoji: "⭐" },
+      { de: "der Regen", plain: "regen", pron: "ডেয়া(র) রেগেন", bn: "বৃষ্টি", img: "images/regen.webp", emoji: "🌧️" },
+      { de: "die Wolke", plain: "wolke", pron: "ডি ভল্কে", bn: "মেঘ", img: "images/wolke.webp", emoji: "☁️" },
+      { de: "der Wind", plain: "wind", pron: "ডেয়া(র) ভিন্ড", bn: "বাতাস", img: "images/wind.webp", emoji: "💨" },
+      { de: "der Berg", plain: "berg", pron: "ডেয়া(র) বের্গ", bn: "পাহাড়", img: "images/berg.webp", emoji: "⛰️" },
+      { de: "der Fluss", plain: "fluss", pron: "ডেয়া(র) ফ্লুস", bn: "নদী", img: "images/fluss.webp", emoji: "🌊" }
+    ]
+  }
+];
